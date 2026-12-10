@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-10T06:23:05.020718Z",
+  "_captured_run_id": "r_b2a3dd73f16a4708a5d0164999b9ffd6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYSAS.CUSTOMER_INFO has 8 observations and 10 variables.",
+    "NOTE: There were 8 observations read from the data set MYSAS.CUSTOMER_INFO.",
+    "NOTE: The data set MYSAS.COUPONMAILER has 8 observations and 6 variables.",
+    "NOTE: There were 8 observations read from the data set MYSAS.CUSTOMER_INFO."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

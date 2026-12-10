@@ -1,0 +1,9 @@
+                                                   The Jenner System             06:22 Thursday, December 10, 2026     1
+
+                                        Name      Sex    Age    Height    Weight
+
+                                        Diana      F      11     53.0      62.5
+                                        Hannah     F      12     57.0      78.0
+                                        Priya      F      12     55.5      75.0
+                                        Rosa       F      11     52.5      58.0
+

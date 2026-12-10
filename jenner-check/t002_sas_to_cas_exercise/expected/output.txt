@@ -1,0 +1,6 @@
+                                                   The Jenner System             06:22 Thursday, December 10, 2026     1
+
+Customer_Name             quantity  Customer_BirthDate
+------------------------------------------------------
+Ada Okafor                       1           12JUL1985
+Sara Haddad                      1           08SEP1988

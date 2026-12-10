@@ -1,0 +1,17 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* Remember to save your program (CTRL S) before each commit */
+5          Proc print data=sashelp.class;
+6          id name;
+7          where sex='F' and age <=12;
+8          run;
+
+NOTE: There were 4 observations read from the data set SASHELP.CLASS.
+      WHERE (sex='F') and (age<=12);
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
