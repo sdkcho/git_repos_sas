@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_sas_to_cas_exercise",
+  "source_file": "From SAS to CAS exercise program.sas",
+  "source_blob_sha": "d9727e7693662be2526f2835f0ae46f8213f17e9",
+  "source_commit": "cb904645baefc5f96aca487731266f5d7a31edfd",
+  "notes": "Five-step exercise; loc_path rewritten to ./ and 8 sample customer_info rows supplied in autoexec; logic unchanged."
+}
